@@ -1,6 +1,7 @@
 # Welcome to the Grocery-List wiki!
 
 Grocery-List is a simple list appclation for ios 9.3 an above and swift 2.2 an above.
+***
 My goal is to make simple apps that can be combine with other apps to make better ideas more complex ideas
 ***
 Copyright (C) 2016  DJABHipHop/BAProductions
